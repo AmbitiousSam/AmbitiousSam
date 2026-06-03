@@ -14,7 +14,6 @@ Python, React, PostgreSQL, and AWS infrastructure.
 ## Live projects
 
 - Sygnific (withsygnific.com) -- AI-powered career platform I built as lead developer
-- [link to any other public project]
 
 ## Certifications
 - AWS Certified Solutions Architect Professional (2025)
