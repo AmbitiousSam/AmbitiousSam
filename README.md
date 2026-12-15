@@ -1,14 +1,14 @@
 <!-- Header -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1F4E79&height=190&section=header&text=Siva%20Kumar&fontColor=E6EDF3&fontSize=52&desc=Full-Stack%20%26%20Platform%20Engineer&descAlignY=72&descSize=18&fontAlignY=38" alt="Siva Kumar — Full-Stack & Platform Engineer" />
+  <img width="100%" src="assets/banner.svg" alt="Siva Kumar — Full-Stack & Platform Engineer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=5B9BD5&center=true&vCenter=true&width=620&lines=Rails+%C2%B7+React+%C2%B7+Go+%C2%B7+AWS;AWS+Solutions+Architect+%E2%80%93+Professional;12+AWS+accounts+%C2%B7+4+environments+%C2%B7+25%2B+services;Building+agents+that+verify+their+own+work" alt="Typing intro" />
+  <img src="assets/typing.svg" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/sivakumark1"><img src="https://img.shields.io/badge/LinkedIn-1F4E79?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/sivakumark1"><img src="https://img.shields.io/badge/LinkedIn-1F4E79?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iI2ZmZmZmZiIvPjx0ZXh0IHg9IjQiIHk9IjE4LjUiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzFGNEU3OSI%2BaW48L3RleHQ%2BPC9zdmc%2B" alt="LinkedIn" /></a>
   <a href="https://siva-kumar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1F4E79?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://medium.com/@sk800489"><img src="https://img.shields.io/badge/Medium-1F4E79?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="mailto:sk800489@gmail.com"><img src="https://img.shields.io/badge/Email-1F4E79?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -98,4 +98,4 @@ Right now I'm building **[EAOS](https://github.com/AmbitiousSam/eng-agent-os)**,
 
 <p align="center"><i>Open to remote and full-time roles in platform engineering, backend / full-stack, and AI infrastructure.</i></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F4E79,100:0B1F3A&height=110&section=footer" />
+<img width="100%" src="assets/footer.svg" />
